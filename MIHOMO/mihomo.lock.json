@@ -80,12 +80,12 @@
     "sha256": "920afb436c16184faf3ef90b5a02a36bd67178d1a77a855013e36ebbe30dcd26"
   },
   "geosite:category-ip-geo-detect": {
-    "size": 12703,
-    "sha256": "a78058303285857bfea7160084df3ada14e7ca11dd4aa5ebb6a5fe2ec36f1608"
+    "size": 12738,
+    "sha256": "27ab47d4c5dd303ee48010748e8464b50718525242f75c989526b3b54abda9d6"
   },
   "geosite:category-ru": {
-    "size": 9513,
-    "sha256": "8959489799921c38455e2e44034ab7c74f44be84c2158280058a8be6668660a4"
+    "size": 9608,
+    "sha256": "28c86dce2fc4aedd30fcd2ef5585dc8af76ee5a385b9ff2dc74b12f995062fef"
   },
   "geosite:epicgames": {
     "size": 413,
