@@ -76,16 +76,16 @@
     "sha256": "10bda6205fb14ee11341ecd8dd0b4fc51f4b3b347b4296da3c9c5f1cafc431ef"
   },
   "geosite:binance": {
-    "size": 547,
-    "sha256": "920afb436c16184faf3ef90b5a02a36bd67178d1a77a855013e36ebbe30dcd26"
+    "size": 553,
+    "sha256": "45bb3f042909cb9473f27bbe25a6cb8d1f1f86f5ded316c0b698958fa97a30a3"
   },
   "geosite:category-ip-geo-detect": {
     "size": 12737,
     "sha256": "6e890a88455b1a4a3421a60c1d5d639da966926f78e46bbc05cfa1818df3e890"
   },
   "geosite:category-ru": {
-    "size": 9629,
-    "sha256": "47714b0f7cc72686480c524abec168f5576f54d4c13aaf321d5b8692a1e5d2b1"
+    "size": 9646,
+    "sha256": "9d7a7c8363597027c095d3a31179d0e39726f040ad7dfa12db88902ea1770224"
   },
   "geosite:epicgames": {
     "size": 413,
@@ -112,8 +112,8 @@
     "sha256": "bf7ec7ec2fef992bfb4005db2956ede591d650319c4863b9f8b6d1ecf593434e"
   },
   "geosite:reddit": {
-    "size": 206,
-    "sha256": "3c7c686ade3088c4781d8bee262c61603618db5b2be4e3e63607b591db7b4ebc"
+    "size": 218,
+    "sha256": "c0209d3e22ef0bdcf08937f7035a5e4514e5273ee419606d35e38b480eb7a568"
   },
   "geosite:ru-available-only-inside": {
     "size": 3296,
