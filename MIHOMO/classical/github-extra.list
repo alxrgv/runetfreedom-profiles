@@ -1,1 +1,1 @@
-# No keyword or regex rules in this category.
+DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$

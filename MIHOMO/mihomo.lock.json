@@ -24,8 +24,8 @@
     "sha256": "acc7d4cb3a1ffd4e8686c5e561d0311213cb9fc32ac3193a3106c354e915cd11"
   },
   "geosite:github:extra": {
-    "size": 46,
-    "sha256": "db27297e7e1050418deb0c536ddf18066b500dd3d876c105132fbe1826265261"
+    "size": 64,
+    "sha256": "e09784691583e22dc24d6e09b3fa6895618d258e14e6ae33c074885352a1b06e"
   },
   "geosite:google-play:extra": {
     "size": 146,
@@ -72,8 +72,8 @@
     "sha256": "f5b8eed929846141e1008c450324579610aa92a8fe7437286a531afc980a4af2"
   },
   "geosite:apple": {
-    "size": 16595,
-    "sha256": "10bda6205fb14ee11341ecd8dd0b4fc51f4b3b347b4296da3c9c5f1cafc431ef"
+    "size": 16642,
+    "sha256": "a1bdf103dc3a3dd08ba6be6e0085ffefba13e7e4bab8fd4c1d846e6841103054"
   },
   "geosite:binance": {
     "size": 553,
@@ -84,16 +84,16 @@
     "sha256": "6e890a88455b1a4a3421a60c1d5d639da966926f78e46bbc05cfa1818df3e890"
   },
   "geosite:category-ru": {
-    "size": 9646,
-    "sha256": "9d7a7c8363597027c095d3a31179d0e39726f040ad7dfa12db88902ea1770224"
+    "size": 9657,
+    "sha256": "3d39ac41ca91ae50ec4150c48cdd400df73ae192e312feef674dddda1d908e74"
   },
   "geosite:epicgames": {
     "size": 413,
     "sha256": "87096a7c01ded9ac4cd8639dbd6871663c1df60b534c78cee34cace1e3b7bd3e"
   },
   "geosite:github": {
-    "size": 890,
-    "sha256": "a15bd2cdd84db2ebcdca1ae3041265f90172445ebd6c07a6eb3118e5929e5fac"
+    "size": 762,
+    "sha256": "85154fdffb11bc900c5ff81dfe93253ce8e78fe6ffeda33cdac6cb62d035cfe4"
   },
   "geosite:google-play": {
     "size": 180,
