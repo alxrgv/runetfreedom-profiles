@@ -1,12 +1,12 @@
 {
   "repository": "runetfreedom/russia-v2ray-rules-dat",
-  "release_tag": "202612292153",
+  "release_tag": "202612301107",
   "geosite": {
-    "sha256": "90da6d51d9ae47cbfb537c93f0d22107dc943932289868fab57112226387989b",
-    "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/download/202612292153/geosite.dat"
+    "sha256": "89214b1be75076ef39ddcd9312e5bb26b79d6b07cc396223a005d8fcd988869d",
+    "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/download/202612301107/geosite.dat"
   },
   "geoip": {
-    "sha256": "f945a388dc8591df663736c797ae35c0942ef13285d8c6ff931feab3d16dfccf",
-    "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/download/202612292153/geoip.dat"
+    "sha256": "52d387dae27c160348880e03edf25e85b727ab454eb00691ef6433bbc48c7b5a",
+    "url": "https://github.com/runetfreedom/russia-v2ray-rules-dat/releases/download/202612301107/geoip.dat"
   }
 }
